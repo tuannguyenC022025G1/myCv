@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nguyễn Hoàng Tuấn — Java Fullstack Developer</title>
+  <meta name="description" content="CV Nguyễn Hoàng Tuấn - Java Fullstack Developer" />
+  <style>
+    :root{
+      --bg:#ffffff; --text:#111827; --muted:#6b7280; --accent:#2563eb; --chip:#f3f4f6; --border:#e5e7eb;
+      --max:1000px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max);margin:0 auto;padding:24px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:16px}
+    .title h1{margin:0;font-size:28px}
+    .title .role{color:var(--muted);margin-top:2px}
+    nav{display:flex;gap:12px;flex-wrap:wrap}
+    nav a{padding:8px 12px;background:var(--chip);border-radius:999px;color:#111}
+    .grid{display:grid;grid-template-columns:1fr 2fr;gap:24px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    section{margin-bottom:24px}
+    h2{font-size:18px;margin:0 0 12px 0;border-bottom:1px solid var(--border);padding-bottom:6px}
+    .card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px}
+    .stack{display:flex;flex-direction:column;gap:12px}
+    .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .muted{color:var(--muted)}
+    ul{margin:8px 0 0 18px}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .chip{background:var(--chip);border:1px solid var(--border);padding:6px 10px;border-radius:999px;font-size:13px}
+    .btn{display:inline-block;padding:10px 14px;border:1px solid var(--border);border-radius:10px;background:#fff}
+    .two-col{columns:2;column-gap:16px}
+    @media (max-width:900px){.two-col{columns:1}}
+    footer{border-top:1px solid var(--border);margin-top:8px;padding-top:12px;font-size:14px;color:var(--muted)}
+    /* In PDF gọn đẹp */
+    @media print{
+      nav,.print-hide{display:none !important}
+      .wrap{padding:0}
+      header{border:none;margin:0 0 8px 0;padding:0}
+      .card{border:none;padding:0}
+      a{color:inherit;text-decoration:none}
+      .chip{border:1px solid #ddd}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Nguyễn Hoàng Tuấn</h1>
+        <div class="role">Java Fullstack Developer</div>
+      </div>
+      <nav>
+        <a href="#contact">Liên hệ</a>
+        <a href="#objective">Mục tiêu</a>
+        <a href="#experience">Kinh nghiệm</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#education">Học vấn</a>
+        <a href="#certs">Chứng chỉ</a>
+      </nav>
+      <div class="print-hide">
+        <button class="btn" onclick="window.print()">Tải PDF</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Cột trái -->
+      <div class="stack">
+        <section id="contact" class="card">
+          <h2>Thông tin cá nhân</h2>
+          <div>📞 <a href="tel:0337595858">0337 59 58 58</a></div>
+          <div>✉️ <a href="mailto:tuan4695hatinh@gmail.com">tuan4695hatinh@gmail.com</a></div>
+          <div>📍 Gia Lâm, Hà Nội</div>
+        </section>
+
+        <section id="skills" class="card">
+          <h2>Kỹ năng</h2>
+          <div><strong>Backend</strong></div>
+          <div class="chips">
+            <span class="chip">Java Core</span><span class="chip">OOP</span>
+            <span class="chip">Exception Handling</span><span class="chip">Collections</span>
+            <span class="chip">Generics</span><span class="chip">Spring Boot</span>
+            <span class="chip">Spring MVC</span><span class="chip">Spring Data JPA</span>
+            <span class="chip">RESTful API</span><span class="chip">Hibernate ORM</span>
+            <span class="chip">Validation/Annotation</span><span class="chip">JUnit/TDD</span>
+          </div>
+          <div style="margin-top:10px"><strong>Frontend</strong></div>
+          <div class="chips">
+            <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript (ES6+)</span>
+            <span class="chip">ReactJS</span><span class="chip">JSX</span>
+            <span class="chip">Event/Form Handling</span><span class="chip">AJAX/Fetch/Axios</span>
+            <span class="chip">Responsive</span><span class="chip">Tailwind</span><span class="chip">Bootstrap</span>
+          </div>
+          <div style="margin-top:10px"><strong>Database</strong></div>
+          <div class="chips">
+            <span class="chip">MySQL</span><span class="chip">ERD</span>
+            <span class="chip">Indexing/Optimization</span>
+            <span class="chip">JOIN/GROUP BY/HAVING</span>
+          </div>
+          <div style="margin-top:10px"><strong>DevOps / Công cụ</strong></div>
+          <div class="chips">
+            <span class="chip">Git/GitHub</span><span class="chip">PR/Branching/Merge</span>
+            <span class="chip">Resolve Conflict</span><span class="chip">IntelliJ IDEA</span>
+            <span class="chip">VS Code/WebStorm</span><span class="chip">Postman</span>
+            <span class="chip">Gradle</span><span class="chip">Maven</span>
+            <span class="chip">XAMPP/Tomcat</span><span class="chip">Docker (basic)</span>
+          </div>
+          <div style="margin-top:10px"><strong>Kỹ năng mềm</strong></div>
+          <div class="two-col">
+            • Giao tiếp<br/>
+            • Làm việc nhóm (Scrum/Agile, Daily, Code Review)<br/>
+            • Quản lý thời gian<br/>
+            • Giải quyết vấn đề<br/>
+            • Tự học & thích nghi<br/>
+            • Tư duy phản biện
+          </div>
+        </section>
+
+        <section id="certs" class="card">
+          <h2>Chứng chỉ</h2>
+          <div><strong>Java FullStack</strong> — 2025</div>
+          <div><strong>IELTS Academic 8.0 Overall</strong> — 2021</div>
+        </section>
+
+        <section class="card">
+          <h2>Sở thích</h2>
+          <div>Đọc sách, nghe nhạc, tìm hiểu văn hóa, chính trị và các vấn đề xã hội</div>
+        </section>
+      </div>
+
+      <!-- Cột phải -->
+      <div class="stack">
+        <section id="objective" class="card">
+          <h2>Mục tiêu nghề nghiệp</h2>
+          <p>Tôi đang tìm kiếm một môi trường ổn định để phát triển chuyên môn lập trình bằng ngôn ngữ Java, đồng thời có định hướng để thử sức ở nhiều ngôn ngữ lập trình khác. Tôi mong muốn đóng góp vào những sản phẩm có tính ứng dụng cao.</p>
+        </section>
+
+        <section id="experience" class="card">
+          <h2>Kinh nghiệm làm việc</h2>
+
+          <div class="row"><strong>Full-Stack Developer — Dự án RentalHouse</strong><span class="muted">(08/2025 → Nay)</span></div>
+          <ul>
+            <li>Phát triển trang web cho thuê nhà (ReactJS + Spring Boot + MySQL).</li>
+            <li>Thiết kế & triển khai RESTful API: người dùng, bài đăng, hợp đồng thuê.</li>
+            <li>Đăng nhập/đăng ký, phân quyền (người thuê, chủ nhà, admin), Spring Security + JWT.</li>
+            <li>Tìm kiếm, lọc, CRUD bài đăng; validate & xử lý ngoại lệ.</li>
+            <li>Hỗ trợ kết nối API & luồng dữ liệu cho frontend.</li>
+            <li>GitHub: <a href="https://github.com/MarcoHoang/rental-house-frontend/tree/dev">Frontend</a> • <a href="https://github.com/MarcoHoang/rental-house-backend/tree/dev">Backend</a></li>
+          </ul>
+
+          <div class="row" style="margin-top:10px"><strong>Back-End Developer — iNotes</strong><span class="muted">(07/2025)</span></div>
+          <ul>
+            <li>Ứng dụng ghi chú cá nhân (Java, Servlet/JSP, MySQL, MVC).</li>
+            <li>CRUD ghi chú; tìm kiếm & phân loại theo từ khóa; validate dữ liệu.</li>
+            <li>JDBC/Hibernate; tổ chức source theo best practices.</li>
+            <li>Repo: <a href="https://github.com/tuannguyenC022025G1/case-study-module-4">case-study-module-4</a></li>
+          </ul>
+
+          <div class="row" style="margin-top:10px"><strong>Back-End Developer — iNotes (Module 3)</strong><span class="muted">(06/2025)</span></div>
+          <ul>
+            <li>CRUD ghi chú bằng Java Servlet, JSP, MySQL theo mô hình MVC (Controller/Service/DAO).</li>
+            <li>Tìm kiếm ghi chú theo từ khóa & phân trang; quản lý code bằng Git/GitHub.</li>
+            <li>Repo: <a href="https://github.com/tuannguyenC022025G1/inotes_module3">inotes_module3</a></li>
+          </ul>
+
+          <div class="row" style="margin-top:10px"><strong>Back-End Developer — Ứng dụng quản lý Furama Resort</strong><span class="muted">(05/2025)</span></div>
+          <ul>
+            <li>Quản lý khách hàng, dịch vụ (villa/house/room), nhân viên, hợp đồng bằng Java Core.</li>
+            <li>OOP, Collections; đọc/ghi CSV; menu console; UML cơ bản.</li>
+          </ul>
+        </section>
+
+        <section id="education" class="card">
+          <h2>Học vấn</h2>
+          <div class="row"><strong>CodeGym Hà Nội — Lập trình viên Java</strong><span class="muted">(02/2025 → 09/2025)</span></div>
+          <ul>
+            <li>Đồ án tốt nghiệp: hệ thống cho thuê nhà RentalHouse (React + Spring Boot).</li>
+            <li>Học & thực hành: Java Core, OOP, SQL/MySQL, HTML/CSS/JS, Servlet/JSP, Spring Boot, ReactJS.</li>
+            <li>Case study thực tế; Git/GitHub; quy trình Scrum; thuyết trình & demo sản phẩm.</li>
+          </ul>
+        </section>
+
+        <footer class="muted">© Nguyễn Hoàng Tuấn</footer>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
